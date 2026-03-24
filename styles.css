@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: #F5F5F5;
+    font-family: 'Roboto', sans-serif;
+}
+
+menu {
+    list-style: none;
+}
+
+.container {
+    padding: 20px 0 20px 110px;
+}
+
+.header {
+    display: flex;
+    gap: 244px;
+    margin-bottom: 4px;
+    background: #fff;
+}
+
+.nav {
+    display: flex;
+    gap: 244px;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu__links {
+    gap: 70px;
+}
+
+.navigation_link {
+    color: #1A1A1A;
+    text-decoration: none;
+}
+
+.menu__icons {
+    gap: 22px;
+}
+
+.main-content {
+    position: relative;
+    overflow: hidden; 
+    background-color: #FAFAFA;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+
+.hero-bg-text {
+    position: absolute;
+    top: 0px;
+    left: -20px;
+    font-size: 190px;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 900;
+    color: rgba(0, 0, 0, 0.03); 
+    z-index: 0;
+    line-height: 0.85;
+    pointer-events: none;
+}
+
+.hero-left, .hero-right {
+    position: relative;
+    z-index: 1; 
+}
+
+.track-label {
+    display: block;
+    font-weight: 600;
+    font-size: 12px;
+    color: #044D8C; 
+    margin-bottom: 8px;
+}
+
+.track-form {
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #FFFFFF;
+    border: 1px solid #044D8C;
+    border-right: none;
+    padding-left: 16px;
+    height: 50px;
+}
+
+.input-wrapper input {
+    border: none;
+    outline: none;
+    padding: 0 16px;
+    height: 100%;
+    width: 250px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn-track {
+    background: #044D8C;
+    color: #FFFFFF;
+    border: none;
+    height: 50px;
+    padding: 0 32px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-title {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #044D8C;
+    font-weight: 700;
+}
+
+.hero-boxes {
+    width: 500px;
+}
+
+.quick-actions {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 80px;
+}
+
+.choose-menu-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.info-section {
+    padding-bottom: 80px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.cards-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #EAEAEA;
+    padding: 32px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 32px;
+    flex-grow: 1;
+}
+
+.card-btn {
+    align-self: flex-start;
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #044D8C;
+    color: #044D8C;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    border-radius: 24px;
+    text-transform: uppercase;
+}
+
+.card-btn:hover {
+    background-color: #044D8C;
+    color: #fff;
+}
+
+.footer {
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    gap: 264px;
+    background: #044D8C;
+}
+
+.footer-header {
+    margin-bottom: 12px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 26px;
+    color: #F2BE22;
+}
+
+.footer-menu__link {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #E3E3E3;
+    text-decoration: none;
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.customer-service {
+    margin-bottom: 42px;
+}
+
+.footer-social-menu {
+    display: flex;
+    gap: 24px;
+}
+
+.social-header {
+    font-size: 16px;
+    line-height: 19px;
+}
